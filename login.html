@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vanguard Hoops - LOG IN</title>
+
+<style>
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #000;
+    color: white;
+    overflow-x: hidden;
+}
+
+
+header{
+    background-color: #ff7324;
+    padding: 15px 60px;
+    width: 100%;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-links-left,
+.nav-links-right{
+    display: flex;
+    align-items: center;
+}
+
+.navbar a{
+    text-decoration: none;
+    color: white;
+    font-size: 1.2rem;
+    margin: 0 15px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.navbar a:hover{
+    opacity: 0.7;
+}
+
+
+
+.signup-container{
+    min-height: calc(100vh - 70px);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+
+    padding: 50px 20px;
+}
+
+.mini-logo{
+    position: absolute;
+
+    top: 40px;
+    left: 40px;
+}
+
+.mini-logo .vanguard{
+    color: #ff7324;
+
+    font-size: 4rem;
+    font-style: italic;
+    font-weight: bold;
+
+    line-height: 0.8;
+}
+
+.mini-logo .hoops{
+    color: white;
+
+    font-size: 3rem;
+    font-style: italic;
+    font-weight: bold;
+
+    margin-left: 35px;
+}
+
+
+.signup-form{
+    width: 100%;
+    max-width: 950px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.profile-logo{
+    width: 220px;
+
+    margin-bottom: 45px;
+}
+
+
+.input-group{
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+
+    margin-bottom: 28px;
+}
+
+.input-group label{
+    font-size: 2.2rem;
+
+    white-space: nowrap;
+
+    margin-right: 10px;
+}
+
+.input-group input{
+    flex: 1;
+
+    background: transparent;
+
+    border: none;
+    border-bottom: 3px solid white;
+
+    color: white;
+
+    font-size: 2rem;
+
+    outline: none;
+
+    padding: 5px;
+}
+
+
+.btn-wrapper{
+    margin-top: 40px;
+
+    display: flex;
+    justify-content: center;
+}
+
+
+.signup-btn{
+    position: relative;
+
+    width: 620px;
+    height: 110px;
+
+    background-color: #f79b59;
+
+    border: none;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+
+    transform: skew(-20deg);
+
+    transition: 0.3s;
+
+    overflow: visible;
+}
+
+.signup-btn:hover{
+    transform: skew(-20deg) scale(1.03);
+    background-color: #ff7324;
+}
+
+
+
+.signup-btn span{
+    color: white;
+
+    font-size: 4.5rem;
+    font-weight: bold;
+    font-style: italic;
+
+    transform: skew(20deg);
+
+    margin-left: 120px;
+
+    text-shadow: 0px 6px 10px rgba(0,0,0,0.35);
+}
+
+
+.fireball{
+    position: absolute;
+
+    left: -120px;
+    top: 50%;
+
+    transform: translateY(-50%) skew(20deg);
+
+    width: 260px;
+
+    z-index: 5;
+
+    pointer-events: none;
+}
+
+</style>
+</head>
+
+<body>
+
+
+<header>
+
+    <nav class="navbar">
+
+        <div class="nav-links-left">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="activities.html">Activities</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <div class="nav-links-right">
+            <a href="login.html" class="active">Login</a>
+            <a href="signup.html">Sign up</a>
+        </div>
+
+    </nav>
+
+</header>
+
+
+
+<main class="signup-container">
+
+    <!-- SMALL LOGO -->
+
+    <div class="mini-logo">
+        <div class="vanguard">VANGUARD</div>
+        <div class="hoops">HOOPS</div>
+    </div>
+
+
+
+    <form class="signup-form" id="loginForm">
+
+        <!-- PROFILE LOGO -->
+        <img src="logo photo.png" alt="User Logo" class="profile-logo">
+
+        <!-- INPUTS -->
+
+        <div class="input-group">
+            <label>Full Name/Username:</label>
+            <input type="text" required>
+        </div>
+
+        <div class="input-group">
+            <label>Password:</label>
+            <input type="password" required>
+        </div>
+
+        <div class="input-group">
+            <label>Email:</label>
+            <input type="email" required>
+        </div>
+
+
+
+        <div class="btn-wrapper">
+
+            <button type="submit" class="signup-btn">
+
+  
+                <img src="fireball.png" alt="Fireball" class="fireball">
+
+               
+                <span>SIGN UP</span>
+
+            </button>
+
+        </div>
+
+    </form>
+
+</main>
+
+
+<script>
+
+const loginForm = document.getElementById('loginForm');
+
+loginForm.addEventListener('submit', function(event){
+
+    event.preventDefault();
+
+    alert("Successfully Logged In, Go to CONTACT to start your first experience with us!");
+
+});
+
+</script>
+
+</body>
+</html>

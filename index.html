@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Vanguard Hoops</title>
+
+<style>
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: black;
+    color: white;
+}
+
+
+
+header{
+    background-color: #ff7324;
+    padding: 18px 50px;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-links-left,
+.nav-links-right{
+    display: flex;
+    align-items: center;
+}
+
+.navbar a{
+    text-decoration: none;
+    color: white;
+    margin: 0 18px;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.navbar a:hover{
+    opacity: 0.7;
+}
+
+
+
+.background{
+    height: 88vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+    overflow: hidden;
+
+    text-align: center;
+}
+
+.content{
+    z-index: 2;
+}
+
+
+
+.title-vanguard{
+    font-size: 170px;
+    font-style: italic;
+    font-weight: bold;
+    color: #ff7324;
+
+    line-height: 0.9;
+}
+
+.title-hoops{
+    font-size: 170px;
+    font-style: italic;
+    font-weight: bold;
+    color: white;
+
+    line-height: 0.9;
+
+    margin-bottom: 55px;
+}
+
+
+
+.cta-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.join-btn{
+    position: relative;
+
+    width: 560px;
+    height: 95px;
+
+    background-color: #f79b59;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-decoration: none;
+
+    transform: skew(-20deg);
+
+    transition: 0.3s;
+
+    overflow: visible;
+}
+
+.join-btn:hover{
+    transform: skew(-20deg) scale(1.03);
+    background-color: #ff7324;
+}
+
+/* BUTTON TEXT */
+
+.join-btn span{
+    color: white;
+
+    font-size: 68px;
+    font-weight: bold;
+
+    transform: skew(20deg);
+
+    margin-left: 80px;
+
+    text-shadow: 0px 6px 10px rgba(0,0,0,0.35);
+}
+
+
+
+.fireball{
+    position: absolute;
+
+    left: -120px;
+    top: 50%;
+
+    transform: translateY(-50%) skew(20deg);
+
+    width: 250px;
+
+    z-index: 5;
+
+    pointer-events: none;
+}
+
+
+
+.basketball-player{
+    position: absolute;
+
+    right: 0;
+    bottom: 0;
+
+    width: 40%;
+    height: 80%;
+
+    background: url('your-player-image.png') no-repeat bottom center;
+    background-size: contain;
+
+    opacity: 0.6;
+}
+
+</style>
+</head>
+
+<body>
+
+
+
+<header>
+
+    <nav class="navbar">
+
+        <div class="nav-links-left">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="activities.html">Activities</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <div class="nav-links-right">
+            <a href="login.html">Login</a>
+            <a href="signup.html">Sign up</a>
+        </div>
+
+    </nav>
+
+</header>
+
+
+
+<main>
+
+    <section class="background">
+
+        <div class="content">
+
+            <h1 class="title-vanguard">VANGUARD</h1>
+
+            <h1 class="title-hoops">HOOPS</h1>
+
+           
+
+            <div class="cta-container">
+
+                <a href="signup.html" class="join-btn">
+
+                    
+                    <img src="fireball.png" alt="Fire Basketball" class="fireball">
+
+                 
+                    <span>JOIN NOW!</span>
+
+                </a>
+
+            </div>
+
+        </div>
+
+        
+        <div class="basketball-player"></div>
+
+    </section>
+
+</main>
+
+</body>
+</html>

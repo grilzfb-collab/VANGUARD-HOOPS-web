@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vanguard Hoops - Activities</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+   
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #000;
+            color: white;
+            line-height: 1.5;
+            overflow-x: hidden;
+        }
+
+
+        header {
+            background-color: #ff7324;
+            padding: 15px 60px;
+        }
+
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+
+        .navbar a {
+            text-decoration: none;
+            color: white;
+            font-size: 1.1rem;
+            margin: 0 15px;
+            font-weight: 500;
+        }
+
+
+        .navbar a.active {
+            font-weight: 700;
+            text-decoration: underline;
+        }
+
+
+        .activities-container {
+            padding: 60px;
+            max-width: 1300px;
+            margin: 0 auto;
+        }
+
+
+        .activities-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 40px;
+        }
+
+
+        .mini-logo {
+            font-family: 'Oswald', sans-serif;
+            line-height: 0.8;
+        }
+
+
+        .mini-logo .vanguard { color: #ff7324; font-size: 3rem; font-style: italic; display: block; }
+        .mini-logo .hoops { color: white; font-size: 2.2rem; display: block; margin-left: 10px; }
+
+
+        .main-title {
+            font-family: 'Oswald', sans-serif;
+            font-size: 3.5rem;
+            text-align: center;
+            font-style: italic;
+            text-transform: uppercase;
+            max-width: 700px;
+        }
+
+
+        .header-img-placeholder {
+            width: 300px;
+            height: 180px;
+            background-color: transparent;
+        }
+
+
+        .intro-text {
+            text-align: center;
+            font-size: 1.3rem;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #fff;
+            padding-bottom: 30px;
+        }
+
+
+        .activities-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+            margin-bottom: 60px;
+        }
+
+
+        .activity-item h3 {
+            font-size: 1.1rem;
+            margin-bottom: 12px;
+            color: #fff;
+        }
+
+
+        .activity-item p, .activity-item li {
+            font-size: 0.95rem;
+            color: #ccc;
+        }
+
+
+        .activity-item ul {
+            padding-left: 18px;
+            margin-top: 8px;
+        }
+
+
+        .bottom-section {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+            margin-top: 20px;
+        }
+
+
+        .post-game-side {
+            flex: 1;
+            max-width: 400px;
+        }
+
+
+        .specialized-box-small {
+            background-color: #ff9d5c;
+            padding: 30px 40px;
+            flex: 1.5;
+            transform: skewX(-15deg);
+        }
+
+
+        .specialized-content {
+            transform: skewX(15deg);
+        }
+
+
+        .specialized-content h2 {
+            font-family: 'Oswald', sans-serif;
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+        }
+
+
+        .specialized-content p {
+            margin-bottom: 10px;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+
+        .specialized-content ul {
+            list-style: disc;
+            padding-left: 20px;
+        }
+
+
+        .specialized-content li {
+            margin-bottom: 8px;
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+<body>
+
+
+    <header>
+        <nav class="navbar">
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="activities.html" class="active">Activities</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="nav-links">
+                <a href="login.html">Login</a>
+                <a href="signup.html">Sign up</a>
+            </div>
+        </nav>
+    </header>
+
+
+    <main class="activities-container">
+       
+        <section class="activities-header">
+            <div class="mini-logo">
+                <span class="vanguard">VANGUARD</span>
+                <span class="hoops">HOOPS</span>
+            </div>
+            <h1 class="main-title">OUR ACTIVITIES: THE VANGUARD EXPERIENCE</h1>
+            <div class="header-img-placeholder"></div>
+        </section>
+
+
+        <p class="intro-text">
+            To reach the "Apex" of your game, consistency and structure are required. Every session at Vanguard Hoops is designed to maximize ball-time while building high-level game IQ.
+        </p>
+
+
+        <div class="activities-grid">
+            <div class="activity-item">
+                <h3>1. The Dynamic Start (Warm-Up)</h3>
+                <p>We don't just "stretch", we prepare. Setiap sesi dimulai dengan 10 menit gerakan dinamis yang dirancang khusus untuk pemain basket. Ini termasuk:</p>
+                <ul>
+                    <li>Mobility Drills: Fokus pada pergelangan kaki, pinggul, dan bahu.</li>
+                    <li>Court Sprints: Membangun stamina "fast-break".</li>
+                </ul>
+            </div>
+
+
+            <div class="activity-item">
+                <h3>2. Technical Skill Labs (Drills)</h3>
+                <p>Selama 20 menit, kami membedah fundamental tingkat lanjut untuk siswa kelas 10-12:</p>
+                <ul>
+                    <li>Precision Shooting: Latihan repetisi tinggi dari perimeter.</li>
+                    <li>Ball Security: Dribbling di bawah tekanan lawan.</li>
+                    <li>Defensive IQ: Mempelajari cara menutup jalur lawan.</li>
+                </ul>
+            </div>
+
+
+            <div class="activity-item">
+                <h3>3. "The Run" (Tournament Scrimmage)</h3>
+                <p>Inti dari klub kami adalah kompetisi. Kami mendedikasikan waktu terbesar untuk gameplay terorganisir:</p>
+                <ul>
+                    <li>Winners Stay Format: Game intensitas tinggi di mana tim pemenang bertahan di lapangan.</li>
+                    <li>Scenario Play: Latihan situasi "clutch-time" (detik-detik terakhir).</li>
+                </ul>
+            </div>
+        </div>
+
+
+        <div class="bottom-section">
+            <div class="post-game-side">
+                <div class="activity-item">
+                    <h3>4. Post-Game Analysis & Cool Down</h3>
+                    <p>Setiap sesi diakhiri dengan diskusi grup. Kami membahas "Play of the Day" dan berbagi umpan balik taktis agar semua pemain pulang dengan pemahaman lebih baik dari saat mereka datang.</p>
+                </div>
+            </div>
+
+
+            <div class="specialized-box-small">
+                <div class="specialized-content">
+                    <h2>Specialized Seasonal Events</h2>
+                    <p>Beyond our weekly sessions, Vanguard Hoops members gain access to:</p>
+                    <ul>
+                        <li><strong>Internal 3-on-3 Tournaments:</strong> Kompetisi kecepatan tinggi untuk melatih chemistry tim.</li>
+                        <li><strong>Guest Skills Clinics:</strong> Sesi khusus yang dipandu oleh pelatih tamu lokal untuk posisi spesifik.</li>
+                        <li><strong>Social Mixers:</strong> Acara di luar lapangan untuk membangun pertemanan.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+
+    </main>
+
+
+</body>
+</html>

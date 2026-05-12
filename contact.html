@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vanguard Hoops - Contact</title>
+
+<style>
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: black;
+    color: white;
+    overflow-x: hidden;
+}
+
+
+header{
+    background-color: #ff7324;
+    padding: 18px 60px;
+    width: 100%;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-links-left,
+.nav-links-right{
+    display: flex;
+    align-items: center;
+}
+
+.navbar a{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    margin: 0 18px;
+    transition: 0.3s;
+}
+
+.navbar a:hover{
+    opacity: 0.7;
+}
+
+.navbar a.active{
+    font-weight: bold;
+}
+
+
+.contact-container{
+    min-height: calc(100vh - 80px);
+    position: relative;
+    padding: 40px 60px 80px;
+}
+
+
+.mini-logo{
+    position: absolute;
+    top: 35px;
+    left: 50px;
+    z-index: 1;
+}
+
+.mini-logo .vanguard{
+    color: #ff7324;
+    font-size: 70px;
+    font-style: italic;
+    font-weight: bold;
+    line-height: 0.85;
+}
+
+.mini-logo .hoops{
+    color: white;
+    font-size: 52px;
+    font-style: italic;
+    font-weight: bold;
+    margin-left: 30px;
+    line-height: 1;
+}
+
+
+.banner-wrapper{
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    position: relative;
+    z-index: 2;
+}
+
+.contact-banner{
+    position: relative;
+    width: 760px;     
+    height: 90px;        
+    background-color: #f79b59;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform: skew(-20deg);
+    margin-left: 180px;    /* move banner to the right so it doesn't cover logo */
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+/* Banner text */
+.contact-banner span{
+    color: white;
+    font-size: 64px;      
+    font-weight: bold;
+    font-style: italic;
+    transform: skew(20deg);
+    margin-left: 70px;    
+    text-shadow: 0 4px 8px rgba(0,0,0,0.35);
+}
+
+
+.fireball{
+    position: absolute;
+    left: -95px;           /* reduced overlap */
+    top: 50%;
+    transform: translateY(-50%) skew(20deg);
+    width: 180px;          /* smaller fireball */
+    z-index: 3;
+    pointer-events: none;
+}
+
+
+.info-section{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+    margin-top: 120px;
+    flex-wrap: wrap;
+}
+
+/* User photo */
+.user-photo{
+    width: 320px;
+    max-width: 100%;
+}
+
+/* Contact info */
+.contact-info{
+    font-size: 3rem;
+    line-height: 1.8;
+}
+
+.contact-info p{
+    margin-bottom: 10px;
+}
+
+/* Location */
+.location-name{
+    font-style: italic;
+    font-weight: bold;
+}
+
+@media (max-width: 1024px){
+    .mini-logo .vanguard{
+        font-size: 52px;
+    }
+
+    .mini-logo .hoops{
+        font-size: 38px;
+    }
+
+    .contact-banner{
+        width: 600px;
+        height: 80px;
+        margin-left: 120px;
+    }
+
+    .contact-banner span{
+        font-size: 48px;
+    }
+
+    .fireball{
+        width: 150px;
+        left: -75px;
+    }
+
+    .contact-info{
+        font-size: 2.2rem;
+    }
+}
+
+@media (max-width: 768px){
+    .mini-logo{
+        position: static;
+        margin-bottom: 30px;
+        text-align: center;
+    }
+
+    .mini-logo .hoops{
+        margin-left: 0;
+    }
+
+    .banner-wrapper{
+        margin-top: 0;
+    }
+
+    .contact-banner{
+        width: 90%;
+        height: 70px;
+        margin-left: 0;
+    }
+
+    .contact-banner span{
+        font-size: 36px;
+        margin-left: 50px;
+    }
+
+    .fireball{
+        width: 110px;
+        left: -50px;
+    }
+
+    .info-section{
+        flex-direction: column;
+        gap: 40px;
+        margin-top: 80px;
+        text-align: center;
+    }
+
+    .user-photo{
+        width: 220px;
+    }
+
+    .contact-info{
+        font-size: 1.6rem;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+
+<header>
+    <nav class="navbar">
+
+        <div class="nav-links-left">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="activities.html">Activities</a>
+            <a href="contact.html" class="active">Contact</a>
+        </div>
+
+        <div class="nav-links-right">
+            <a href="login.html">Login</a>
+            <a href="signup.html">Sign up</a>
+        </div>
+
+    </nav>
+</header>
+
+
+<main class="contact-container">
+
+
+    <div class="mini-logo">
+        <div class="vanguard">VANGUARD</div>
+        <div class="hoops">HOOPS</div>
+    </div>
+
+
+    <div class="banner-wrapper">
+        <div class="contact-banner">
+
+            <!-- FIREBALL -->
+            <img src="fireball.png" alt="Fireball" class="fireball">
+
+            <!-- TEXT -->
+            <span>CONTACT</span>
+
+        </div>
+    </div>
+
+
+    <section class="info-section">
+
+      
+        <img src="logo photo.png" alt="User Logo" class="user-photo">
+
+        <div class="contact-info">
+            <p>Phone Number: +628-1345-2367</p>
+            <p>Email: vanguardbc@gmail.com</p>
+            <p>
+                Location:
+                <span class="location-name">Respect Arena</span>
+            </p>
+        </div>
+
+    </section>
+
+</main>
+
+</body>
+</html>
